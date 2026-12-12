@@ -88,7 +88,7 @@ export const site = {
   watcher: 'Nuril',
 
   socials: [
-    { label: 'Instagram', href: 'https://www.instagram.com/daffahnfy/' },
+    { label: 'Instagram', href: 'https://www.instagram.com/daffa.id/' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/daffahan/' },
     { label: 'GitHub', href: 'https://github.com/mazc0de' },
   ],
